@@ -53,6 +53,12 @@ v0.54+ 主要变化：状态栏面板**全中文重绘**（去掉渲染异常的
 
 ---
 
+## G614JVR 实机接入：键盘背光与灯效
+
+在 ROG Strix G16 G614JVR（枪神 8）的 Hackintosh 配置上，键盘 LED 背光已成功接入 macOS 原生键盘亮度控制。日常调亮或调暗直接使用 macOS，氛围灯、灯效和 LED 电源锁管理则由 AuraPilot 负责，体验类似 Windows 下的 G-Helper 或 Armoury Crate（奥创中心）。
+
+这是 G614JVR 的实机集成记录。其他机型的可用灯区、亮度接入和电源锁行为取决于 EFI、固件及设备协议。详见 [G614JVR 项目记录](https://mochen-wu.github.io/G614JVR_G614JVR--Hackintosh/#lighting)。
+
 ## 快速开始
 
 ### 方式一：打开现成的 App
