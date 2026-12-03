@@ -4,7 +4,7 @@
 
 [项目网站](https://mochen-wu.github.io/AuraPilot-macOS/) · [使用指南](https://mochen-wu.github.io/AuraPilot-macOS/guide.html) · [实机截图](https://mochen-wu.github.io/AuraPilot-macOS/gallery.html) · [来源与致谢](ACKNOWLEDGEMENTS.md)
 
-[![AuraPilot 实机界面](docs/images/screen-5.png)](https://mochen-wu.github.io/AuraPilot-macOS/gallery.html)
+[![AuraPilot 实机界面](docs/images/预览9.png)](https://mochen-wu.github.io/AuraPilot-macOS/gallery.html)
 
 图集也收录了软件的石墨灰、冰蓝和粉紫渐变主题实拍。
 
