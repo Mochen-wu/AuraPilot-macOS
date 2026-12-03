@@ -6,6 +6,8 @@
 
 [![AuraPilot 实机界面](docs/images/screen-5.png)](https://mochen-wu.github.io/AuraPilot-macOS/gallery.html)
 
+图集也收录了软件的石墨灰、冰蓝和粉紫渐变主题实拍。
+
 ## 能做什么
 
 | 功能 | 使用说明 |
